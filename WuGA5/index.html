@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Grace Wu's portfolio of data science, web development, and analytics projects.">
+  <title>Grace Wu | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="home">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="header-content">
+      <a class="site-title" href="#home">Grace Wu<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-controls="main-navigation" aria-expanded="false" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="navigation" id="main-navigation" aria-label="Main navigation">
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="welcome-section" aria-labelledby="welcome-heading">
+      <div class="section-content welcome-content">
+        <h1 id="welcome-heading">Hi, I’m Grace</h1>
+        <p>I’m a data science and business student at UNC-Chapel Hill. I’m interested in how people use data to make decisions, and I enjoy building tools that make that a little easier.</p>
+        <div class="welcome-actions">
+          <a class="button is-primary learn-button" href="#projects">View my projects</a>
+          <a class="button is-primary learn-button" href="#contact">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="work-section" id="projects" aria-labelledby="work-heading">
+      <div class="section-content">
+        <h2 id="work-heading">My Work</h2>
+        <div class="gallery">
+          <article class="gallery-item" tabindex="0" aria-labelledby="presence-heading">
+            <img src="images/presence.png" alt="Presence dashboard showing chapter, service, professional development, and total points">
+            <div class="project-content">
+              <h3 id="presence-heading">Presence Web App</h3>
+              <p>I built an attendance and analytics platform that helps 70+ members check in to events and track their progress.</p>
+            </div>
+          </article>
+          <article class="gallery-item" tabindex="0" aria-labelledby="mortgage-heading">
+            <img src="images/mortgage.png" alt="Line chart comparing mortgage default rates by SCHUFA quartile over time">
+            <div class="project-content">
+              <h3 id="mortgage-heading">Mortgage Default Prediction</h3>
+              <p>I built a model to estimate mortgage default risk and compared how different thresholds affect which applications get flagged for review.</p>
+            </div>
+          </article>
+          <article class="gallery-item" tabindex="0" aria-labelledby="analytics-heading">
+            <img src="images/performance.png" alt="Performance Measure Analytics review interface with classification issues and a source document">
+            <div class="project-content">
+              <h3 id="analytics-heading">Performance Measure Analytics</h3>
+              <p>I helped evaluate how accurately AI classifies state government performance measures so users can find and compare them.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="section-content contact-content">
+        <h2 id="contact-heading">Contact me</h2>
+        <div class="form-card">
+          <form class="mailing-form" aria-describedby="demo-note">
+            <div class="form-field">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required>
+            </div>
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" autocomplete="email" required>
+            </div>
+            <div class="form-field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" required></textarea>
+            </div>
+            <button class="button is-primary submit-button" type="submit">Submit</button>
+          </form>
+        </div>
+        <p class="demo-note" id="demo-note">Demo form: messages are not sent. Submit checks the required fields and email format; your text stays here.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-content">&copy; grace wu</div>
+  </footer>
+</body>
+</html>
