@@ -1,4 +1,3 @@
-// Reused from the A4 ZIP: accessible mobile navigation.
 const menuButton = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('.navigation');
 
@@ -17,8 +16,6 @@ navigation.querySelectorAll('a').forEach(function (link) {
   });
 });
 
-// A4's submit handler. Native validation runs before this event.
-// The A4 reset was removed so visitors do not lose their message.
 const mailingForm = document.querySelector('.mailing-form');
 
 mailingForm.addEventListener('submit', function (event) {
